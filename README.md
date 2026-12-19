@@ -1,4 +1,4 @@
-<h1 align="center">React_Native_CommerceApp</h1>
+<h1 align="center">React_Native_E-Commerce</h1>
 
 <p align="center">
   <b>A mobile shopping app with a catalogue, product pages and a cart.</b><br>
